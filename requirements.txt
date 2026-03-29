@@ -1,0 +1,12 @@
+langchain
+langchain-community
+langchain-groq
+fastapi
+uvicorn[standard]
+python-dotenv
+chromadb
+sentence-transformers
+pypdf  
+pandas
+datasets
+nltk

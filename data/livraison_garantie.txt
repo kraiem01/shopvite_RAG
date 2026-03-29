@@ -1,0 +1,30 @@
+# ShopVite — Livraison & Garantie
+
+## Délais de livraison
+- Livraison standard : 3 à 5 jours ouvrés
+- Livraison express : 1 à 2 jours ouvrés (supplément de 4,99 €)
+- Livraison internationale : 7 à 14 jours ouvrés selon la destination
+
+## Frais de livraison
+- Livraison gratuite pour toute commande supérieure à 50 €
+- En dessous de 50 € : 3,99 € en standard, 7,99 € en express
+- Des frais supplémentaires s'appliquent pour les livraisons hors Europe
+
+## Suivi de commande
+Dès l'expédition de votre commande, vous recevrez un e-mail de confirmation avec un numéro de suivi. Vous pouvez suivre votre colis en temps réel depuis la section "Mes commandes" de votre compte.
+
+## Zones de livraison
+Nous livrons en France métropolitaine, en Belgique, en Suisse, au Luxembourg, et dans plus de 30 pays à l'international.
+
+## Garantie produit
+- Tous les produits électroniques vendus sur ShopVite bénéficient d'une garantie constructeur de 2 ans minimum.
+- La garantie couvre les défauts de fabrication et les pannes matérielles non causées par l'utilisateur.
+- Pour activer la garantie, conservez votre facture d'achat.
+
+## Extension de garantie
+Une extension de garantie de 1 ou 2 ans supplémentaires est disponible à l'achat pour la plupart des produits électroniques. Elle est proposée directement sur la page produit.
+
+## Que faire en cas de panne sous garantie ?
+1. Contactez notre service client avec votre numéro de commande et une description du problème.
+2. Notre équipe vous guidera pour effectuer un diagnostic ou organiser l'envoi en réparation.
+3. Si le produit ne peut pas être réparé, nous procéderons à un remplacement ou un remboursement.

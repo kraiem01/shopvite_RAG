@@ -1,0 +1,33 @@
+# ShopVite — FAQ Produits Électroniques
+
+## Smartphones
+
+Question: Quelle est la différence entre les modèles 4G et 5G ?
+Réponse: Les smartphones 5G offrent des vitesses de téléchargement beaucoup plus rapides (jusqu'à 10x) et une latence réduite par rapport à la 4G. Cependant, la couverture 5G n'est pas encore disponible partout. Si vous vivez dans une grande ville, la 5G est recommandée pour un usage futur.
+
+Question: Les smartphones sont-ils déverrouillés tous opérateurs ?
+Réponse: Oui, tous les smartphones vendus sur ShopVite sont déverrouillés et compatibles avec tous les opérateurs mobiles.
+
+## Ordinateurs portables
+
+Question: Quelle configuration choisir pour le télétravail ?
+Réponse: Pour le télétravail bureautique, nous recommandons un processeur Intel Core i5 ou AMD Ryzen 5, 8 Go de RAM minimum, et un SSD de 256 Go. Pour des tâches plus intensives (vidéo, design), privilégiez 16 Go de RAM et un GPU dédié.
+
+Question: Les ordinateurs portables incluent-ils un système d'exploitation ?
+Réponse: La majorité de nos ordinateurs portables sont livrés avec Windows 11 préinstallé. Certains modèles sont disponibles sans OS pour les utilisateurs souhaitant installer Linux.
+
+## Accessoires et compatibilité
+
+Question: Comment savoir si un accessoire est compatible avec mon produit ?
+Réponse: Chaque fiche produit indique les compatibilités dans la section "Caractéristiques". En cas de doute, notre service client peut vous conseiller avant l'achat.
+
+Question: Puis-je acheter des pièces de rechange sur ShopVite ?
+Réponse: Oui, nous proposons une sélection de pièces de rechange et accessoires officiels pour les marques principales. Utilisez la barre de recherche avec le nom de votre modèle pour trouver les pièces compatibles.
+
+## Paiement et commande
+
+Question: Le paiement en plusieurs fois est-il disponible ?
+Réponse: Oui, nous proposons le paiement en 3 ou 4 fois sans frais via Klarna pour toute commande supérieure à 100 €. L'option est disponible au moment du paiement.
+
+Question: Puis-je modifier ma commande après validation ?
+Réponse: Les modifications sont possibles uniquement si la commande n'a pas encore été expédiée. Contactez notre support le plus rapidement possible avec votre numéro de commande.

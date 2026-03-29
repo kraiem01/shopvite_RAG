@@ -1,0 +1,3 @@
+vectorstores/
+venv/
+.env
